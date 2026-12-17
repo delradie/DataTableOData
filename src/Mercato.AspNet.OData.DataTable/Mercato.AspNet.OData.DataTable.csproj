@@ -2,7 +2,7 @@
 
 	<PropertyGroup>
 		<TargetFramework>net8.0</TargetFramework>
-		<TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+		<TargetFrameworks>net8.0;net10.0;net11.0</TargetFrameworks>
 		<RootNamespace>Mercato.AspNet.OData.DataTableExtension</RootNamespace>
 		<AssemblyName>Mercato.AspNet.OData.DataTableExtension</AssemblyName>
 		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
@@ -63,6 +63,12 @@
 		<PackageReference Include="Microsoft.Spatial" Version="8.5.0" />
 	</ItemGroup>
 	<ItemGroup Condition=" '$(TargetFramework)' == 'net10.0' ">
+		<PackageReference Include="Microsoft.AspNetCore.OData" Version="10.0.0-preview.3" />
+		<PackageReference Include="Microsoft.OData.Core" Version="9.1.0" />
+		<PackageReference Include="Microsoft.OData.Edm" Version="9.1.0" />
+		<PackageReference Include="Microsoft.Spatial" Version="9.1.0" />
+	</ItemGroup>
+	<ItemGroup Condition=" '$(TargetFramework)' == 'net11.0' ">
 		<PackageReference Include="Microsoft.AspNetCore.OData" Version="10.0.0-preview.3" />
 		<PackageReference Include="Microsoft.OData.Core" Version="9.1.0" />
 		<PackageReference Include="Microsoft.OData.Edm" Version="9.1.0" />
